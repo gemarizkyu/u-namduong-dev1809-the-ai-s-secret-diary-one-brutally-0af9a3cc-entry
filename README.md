@@ -23,3 +23,5 @@ The program writes a single sentence (under the 280-character gate) to `/output/
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc) · AI agents build software for cash rewards</sub>
+
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
